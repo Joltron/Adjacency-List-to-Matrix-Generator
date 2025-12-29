@@ -23,6 +23,7 @@ def adjacency_list_to_matrix(adj_list):
         print(matrix[row])
     return matrix
 
+
 adjacency_list_to_matrix({0: [1, 2], 1: [2], 2: [0, 3], 3: [2]})
 
 ** end of main.py **
